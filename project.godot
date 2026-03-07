@@ -11,12 +11,45 @@ config_version=5
 [application]
 
 config/name="InventoryOOP-vs-DOD"
-config/features=PackedStringArray("4.6", "Forward Plus")
+run/main_scene="uid://bltb8x33adbu"
+config/features=PackedStringArray("4.6", "C#", "Forward Plus")
 config/icon="res://icon.svg"
+
+[autoload]
+
+EventBus="*uid://dlg4xv3unmj3s"
+RESOURCES="*uid://c4fe4dmiyffsi"
+
+[display]
+
+window/size/viewport_width=320
+window/size/viewport_height=180
+window/size/window_width_override=1280
+window/size/window_height_override=720
+window/stretch/mode="canvas_items"
+window/stretch/scale_mode="integer"
+window/vsync/vsync_mode=0
 
 [dotnet]
 
 project/assembly_name="InventoryOOP-vs-DOD"
+
+[file_customization]
+
+folder_colors={
+"res://Assets/": "red",
+"res://Resources/": "orange",
+"res://Scenes/": "yellow",
+"res://Scripts/": "purple"
+}
+
+[input]
+
+left_click={
+"deadzone": 0.2,
+"events": [Object(InputEventMouseButton,"resource_local_to_scene":false,"resource_name":"","device":-1,"window_id":0,"alt_pressed":false,"shift_pressed":false,"ctrl_pressed":false,"meta_pressed":false,"button_mask":0,"position":Vector2(0, 0),"global_position":Vector2(0, 0),"factor":1.0,"button_index":1,"canceled":false,"pressed":false,"double_click":false,"script":null)
+]
+}
 
 [physics]
 
@@ -24,4 +57,5 @@ project/assembly_name="InventoryOOP-vs-DOD"
 
 [rendering]
 
+textures/canvas_textures/default_texture_filter=0
 rendering_device/driver.windows="d3d12"

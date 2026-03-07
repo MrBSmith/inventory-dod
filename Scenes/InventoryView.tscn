@@ -1,0 +1,42 @@
+[gd_scene format=3 uid="uid://cjp2y8tsgr7wb"]
+
+[ext_resource type="Script" uid="uid://uvxm35qxryw" path="res://Scripts/View/InventoryView.cs" id="1_1b1fu"]
+[ext_resource type="PackedScene" uid="uid://doplgp7yf0w4y" path="res://Scenes/EquipmentSlot.tscn" id="2_1b1fu"]
+
+[node name="InventoryView" type="HBoxContainer" unique_id=2065967536]
+offset_left = 10.0
+offset_top = 92.0
+offset_right = 310.0
+offset_bottom = 180.0
+size_flags_vertical = 3
+script = ExtResource("1_1b1fu")
+
+[node name="Slot" parent="." unique_id=1271397067 instance=ExtResource("2_1b1fu")]
+layout_mode = 2
+size_flags_horizontal = 6
+size_flags_vertical = 4
+
+[node name="Slot2" parent="." unique_id=1397912121 instance=ExtResource("2_1b1fu")]
+layout_mode = 2
+size_flags_horizontal = 6
+size_flags_vertical = 4
+
+[node name="Slot3" parent="." unique_id=2065091725 instance=ExtResource("2_1b1fu")]
+layout_mode = 2
+size_flags_horizontal = 6
+size_flags_vertical = 4
+
+[node name="Slot4" parent="." unique_id=2088646837 instance=ExtResource("2_1b1fu")]
+layout_mode = 2
+size_flags_horizontal = 6
+size_flags_vertical = 4
+
+[node name="Slot5" parent="." unique_id=955062064 instance=ExtResource("2_1b1fu")]
+layout_mode = 2
+size_flags_horizontal = 6
+size_flags_vertical = 4
+
+[node name="Slot6" parent="." unique_id=101812037 instance=ExtResource("2_1b1fu")]
+layout_mode = 2
+size_flags_horizontal = 6
+size_flags_vertical = 4

@@ -1,0 +1,30 @@
+[gd_scene format=3 uid="uid://doplgp7yf0w4y"]
+
+[ext_resource type="Script" uid="uid://bu4micb4a75dq" path="res://Scripts/View/EquipmentView.cs" id="2_ei0t3"]
+
+[node name="EquipmentView" type="Panel" unique_id=1847806490 node_paths=PackedStringArray("textureRect")]
+custom_minimum_size = Vector2(45, 72)
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("2_ei0t3")
+textureRect = NodePath("EquipmentView/TextureRect")
+
+[node name="EquipmentView" type="MarginContainer" parent="." unique_id=497446760]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 12
+theme_override_constants/margin_top = 12
+theme_override_constants/margin_right = 12
+theme_override_constants/margin_bottom = 12
+metadata/_edit_lock_ = true
+
+[node name="TextureRect" type="TextureRect" parent="EquipmentView" unique_id=1520680137]
+layout_mode = 2
+stretch_mode = 2

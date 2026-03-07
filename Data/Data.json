@@ -1,0 +1,41 @@
+{
+    "character": {
+        "stats": {
+            "maxHp": 10,
+            "hp": 10,
+            "defense": 5,
+            "strength": 5
+        },
+        "equipments" : [
+            null,
+            {
+                "type": "Weapon",
+                "damageType": "Fire, Lightning",
+                "fixDataId": 0,
+                "stats": { "maxHp": 0, "hp": 0, "defense": 0, "strength": 7 },
+                "requirements": { "maxHp": 0, "hp": 10, "defense": 0, "strength": 0 }
+            },
+            null
+        ]
+    },
+    "inventory": {
+        "items": [
+            {
+                "type": "Armor",
+                "damageType": "None",
+                "fixDataId": 1,
+                "stats": { "maxHp": 0, "hp": -5, "defense": 10, "strength": 0 },
+                "requirements": { "maxHp": 0, "hp": 0, "defense": 0, "strength": 0 }
+            },
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+        ]
+    }
+}

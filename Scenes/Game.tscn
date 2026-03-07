@@ -1,0 +1,65 @@
+[gd_scene format=3 uid="uid://bltb8x33adbu"]
+
+[ext_resource type="Script" uid="uid://b6h0ldffnky1c" path="res://Scripts/Game/Game.cs" id="1_fgofq"]
+[ext_resource type="PackedScene" uid="uid://cjp2y8tsgr7wb" path="res://Scenes/InventoryView.tscn" id="1_iukft"]
+[ext_resource type="PackedScene" uid="uid://doplgp7yf0w4y" path="res://Scenes/EquipmentSlot.tscn" id="2_2irst"]
+[ext_resource type="Script" uid="uid://c3qxqogegdvf0" path="res://Scripts/Backend/Backend.cs" id="2_gl6un"]
+[ext_resource type="Script" uid="uid://bpkllq5il0pvq" path="res://Scripts/View/View.cs" id="3_2irst"]
+[ext_resource type="Script" uid="uid://c1n5kea77prlx" path="res://Scripts/View/CharacterView.cs" id="4_dahhg"]
+[ext_resource type="PackedScene" uid="uid://djqytyhhvopdg" path="res://Scenes/StatsView.tscn" id="5_3cx6b"]
+[ext_resource type="FontFile" uid="uid://cqsdx4ttj14sa" path="res://Assets/Fonts/SmallPixelBold.ttf" id="6_2irst"]
+
+[node name="Game" type="Node2D" unique_id=565500902 node_paths=PackedStringArray("view", "backend")]
+script = ExtResource("1_fgofq")
+view = NodePath("CanvasLayer/View")
+backend = NodePath("Backend")
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=2151468]
+
+[node name="View" type="VBoxContainer" parent="CanvasLayer" unique_id=147174392 node_paths=PackedStringArray("characterView", "inventoryView")]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("3_2irst")
+characterView = NodePath("CharacterView")
+inventoryView = NodePath("InventoryView")
+metadata/_edit_lock_ = true
+
+[node name="CharacterView" type="HBoxContainer" parent="CanvasLayer/View" unique_id=1804270831 node_paths=PackedStringArray("equipmentViews", "statsView", "requirmentsNotMetLabel")]
+layout_mode = 2
+size_flags_horizontal = 0
+size_flags_vertical = 6
+theme_override_constants/separation = 9
+script = ExtResource("4_dahhg")
+equipmentViews = [NodePath("EquipmentSlot"), NodePath("EquipmentSlot2")]
+statsView = NodePath("StatsView")
+requirmentsNotMetLabel = NodePath("RequirmentNotMet")
+
+[node name="EquipmentSlot" parent="CanvasLayer/View/CharacterView" unique_id=1847806490 instance=ExtResource("2_2irst")]
+layout_mode = 2
+size_flags_horizontal = 6
+size_flags_vertical = 4
+
+[node name="EquipmentSlot2" parent="CanvasLayer/View/CharacterView" unique_id=328229923 instance=ExtResource("2_2irst")]
+layout_mode = 2
+size_flags_horizontal = 6
+size_flags_vertical = 4
+
+[node name="StatsView" parent="CanvasLayer/View/CharacterView" unique_id=1949635542 instance=ExtResource("5_3cx6b")]
+layout_mode = 2
+
+[node name="RequirmentNotMet" type="Label" parent="CanvasLayer/View/CharacterView" unique_id=1132755530]
+visible = false
+modulate = Color(1, 0, 0, 1)
+layout_mode = 2
+size_flags_vertical = 0
+theme_override_fonts/font = ExtResource("6_2irst")
+text = "Requirement not met"
+
+[node name="InventoryView" parent="CanvasLayer/View" unique_id=23706403 instance=ExtResource("1_iukft")]
+layout_mode = 2
+
+[node name="Backend" type="Node" parent="." unique_id=644066051]
+script = ExtResource("2_gl6un")

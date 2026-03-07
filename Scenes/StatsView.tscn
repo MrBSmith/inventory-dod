@@ -1,0 +1,64 @@
+[gd_scene format=3 uid="uid://djqytyhhvopdg"]
+
+[ext_resource type="Script" uid="uid://c7i6wka2i0v83" path="res://Scripts/View/StatsView.cs" id="1_8evod"]
+[ext_resource type="FontFile" uid="uid://cqsdx4ttj14sa" path="res://Assets/Fonts/SmallPixelBold.ttf" id="1_wm31s"]
+
+[node name="StatsView" type="HBoxContainer" unique_id=1766372141 node_paths=PackedStringArray("maxHpLabel", "hpLabel", "defenseLabel", "strengthLabel", "diffMaxHpLabel", "diffHpLabel", "diffDefenseLabel", "diffStrengthLabel")]
+offset_right = 6.0
+offset_bottom = 76.0
+script = ExtResource("1_8evod")
+maxHpLabel = NodePath("VBoxContainer/HBoxContainer/MaxHp")
+hpLabel = NodePath("VBoxContainer/HBoxContainer2/Hp")
+defenseLabel = NodePath("VBoxContainer/HBoxContainer3/Defense")
+strengthLabel = NodePath("VBoxContainer/HBoxContainer4/Strength")
+diffMaxHpLabel = NodePath("VBoxContainer/HBoxContainer/Diff")
+diffHpLabel = NodePath("VBoxContainer/HBoxContainer2/Diff")
+diffDefenseLabel = NodePath("VBoxContainer/HBoxContainer3/Diff")
+diffStrengthLabel = NodePath("VBoxContainer/HBoxContainer4/Diff")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=2140022983]
+layout_mode = 2
+
+[node name="HBoxContainer" type="HBoxContainer" parent="VBoxContainer" unique_id=1698836946]
+layout_mode = 2
+
+[node name="MaxHp" type="Label" parent="VBoxContainer/HBoxContainer" unique_id=1756971836]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("1_wm31s")
+
+[node name="Diff" type="Label" parent="VBoxContainer/HBoxContainer" unique_id=917708189]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("1_wm31s")
+
+[node name="HBoxContainer2" type="HBoxContainer" parent="VBoxContainer" unique_id=1139567903]
+layout_mode = 2
+
+[node name="Hp" type="Label" parent="VBoxContainer/HBoxContainer2" unique_id=1807684492]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("1_wm31s")
+
+[node name="Diff" type="Label" parent="VBoxContainer/HBoxContainer2" unique_id=759055846]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("1_wm31s")
+
+[node name="HBoxContainer3" type="HBoxContainer" parent="VBoxContainer" unique_id=700420183]
+layout_mode = 2
+
+[node name="Defense" type="Label" parent="VBoxContainer/HBoxContainer3" unique_id=1283993588]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("1_wm31s")
+
+[node name="Diff" type="Label" parent="VBoxContainer/HBoxContainer3" unique_id=239039391]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("1_wm31s")
+
+[node name="HBoxContainer4" type="HBoxContainer" parent="VBoxContainer" unique_id=444497516]
+layout_mode = 2
+
+[node name="Strength" type="Label" parent="VBoxContainer/HBoxContainer4" unique_id=2101572618]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("1_wm31s")
+
+[node name="Diff" type="Label" parent="VBoxContainer/HBoxContainer4" unique_id=1304627759]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("1_wm31s")

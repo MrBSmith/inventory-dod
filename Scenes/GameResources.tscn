@@ -1,0 +1,29 @@
+[gd_scene format=3 uid="uid://c4fe4dmiyffsi"]
+
+[ext_resource type="Script" uid="uid://b05j8eebhl2ur" path="res://Scripts/GameResources/GameResources.cs" id="1_gd46j"]
+[ext_resource type="Script" uid="uid://cp5igwaumwib8" path="res://Scripts/Resources/EquipmentFixData.cs" id="2_8crd6"]
+[ext_resource type="Texture2D" uid="uid://j1coskw4galc" path="res://Assets/Sprites/EquipmentSpriteSheet.png" id="3_sqi8s"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_1t0s5"]
+atlas = ExtResource("3_sqi8s")
+region = Rect2(0, 0, 45, 72)
+
+[sub_resource type="Resource" id="Resource_silx8"]
+script = ExtResource("2_8crd6")
+texture = SubResource("AtlasTexture_1t0s5")
+name = "Sword"
+metadata/_custom_type_script = "uid://cp5igwaumwib8"
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_akmc0"]
+atlas = ExtResource("3_sqi8s")
+region = Rect2(45, 0, 45, 72)
+
+[sub_resource type="Resource" id="Resource_xxc4b"]
+script = ExtResource("2_8crd6")
+texture = SubResource("AtlasTexture_akmc0")
+name = "Armor"
+metadata/_custom_type_script = "uid://cp5igwaumwib8"
+
+[node name="GameResources" type="Node2D" unique_id=1301302841]
+script = ExtResource("1_gd46j")
+equipmentFixDatas = Array[Object]([SubResource("Resource_silx8"), SubResource("Resource_xxc4b")])
